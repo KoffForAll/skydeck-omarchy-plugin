@@ -7,6 +7,10 @@ The widget shows the home place's temperature, wind speed, and rain chance. It
 opens Skydeck with a left click and refreshes the forecast immediately with a
 right click. Wind is shown in the unit selected in Skydeck (`km/h` or `m/s`).
 
+## Language
+
+With Skydeck 0.4.0 or newer, the widget follows the app language choice (Auto, English, Suomi or Deutsch). Older app versions use the Omarchy language. Missing translations fall back to English.
+
 ## Requirements
 
 - Omarchy 4.5 or newer
@@ -19,7 +23,7 @@ Install Skydeck first, then copy this repository's contents to:
 
 ```sh
 mkdir -p ~/.config/omarchy/plugins/antti.skydeck
-cp BarWidget.qml manifest.json ~/.config/omarchy/plugins/antti.skydeck/
+cp -R ./*.qml manifest.json i18n ~/.config/omarchy/plugins/antti.skydeck/
 omarchy-restart-shell
 ```
 
