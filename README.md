@@ -5,7 +5,11 @@ a multi-place weather app that combines Open-Meteo, Yr/MET Norway, and FMI.
 
 The widget shows the home place's temperature, wind speed, and rain chance. It
 opens Skydeck with a left click and refreshes the forecast immediately with a
-right click. Wind is shown in the unit selected in Skydeck (`km/h` or `m/s`).
+right click. Wind is shown in the unit selected in Skydeck (`km/h` or `m/s`). The hover tooltip
+shows the date and time of the last successful forecast. Cached data is marked
+old after 30 minutes or when its update time cannot be verified; the last
+good forecast is retained if a cache read fails. If there is no cached
+forecast, the widget stays available to open Skydeck or refresh it.
 
 ## Language
 
